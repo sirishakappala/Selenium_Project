@@ -5,7 +5,7 @@
     <classes>
       
       
-      <class name="packagename.AmazonProject1.TC03_LoginFailwithInvalidCredentials"/>
+      <class name="packagename.AmazonProject1.EndToEndTextCase"/>
       
       
     </classes>
